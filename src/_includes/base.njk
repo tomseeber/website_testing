@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% if title %}{{ title }} | {% endif %}Realm of Digital Sorcery</title>
+    {% if metaDescription %}
+    <meta name="description" content="{{ metaDescription }}">
+    {% endif %}
+    <link rel="stylesheet" href="/css/lipson.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <a href="/" class="nav-link">Realm of Digital Sorcery</a>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Portal</a>
+                <a href="/posts/" class="nav-link">Chronicles</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        {{ content }}
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Realm of Digital Sorcery. Woven with Eleventy and Lipson magic.</p>
+    </footer>
+</body>
+</html>

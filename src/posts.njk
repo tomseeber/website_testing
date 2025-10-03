@@ -1,0 +1,27 @@
+---
+layout: base.njk
+title: Digital Chronicles
+metaDescription: "Explore all the mystical chronicles and ancient knowledge in our digital library. Discover the secrets of arcane webcraft, enchanted styling, and digital storytelling."
+---
+
+<h1>All Digital Chronicles</h1>
+
+<div class="posts-list">
+    {% for post in collections.posts %}
+    <article class="post-summary">
+        {% if post.data.titleImage %}
+        <img src="{{ post.data.titleImage }}" alt="{{ post.data.title }}" class="post-summary-image">
+        {% endif %}
+        <div class="post-summary-content">
+            <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+            <div class="post-meta">
+                <time datetime="{{ post.data.date | date('YYYY-MM-DD') }}">{{ post.data.date | date }}</time>
+                {% if post.data.author %}
+                <span>by {{ post.data.author }}</span>
+                {% endif %}
+            </div>
+            <p class="post-excerpt">{{ post.data.excerpt or post.templateContent | truncate(200) }}</p>
+        </div>
+    </article>
+    {% endfor %}
+</div>

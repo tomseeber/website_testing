@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Sky gradient -->
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#16213e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f3460;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Dragon fire gradient -->
+    <radialGradient id="fireGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#bd1d21;stop-opacity:0.9" />
+      <stop offset="50%" style="stop-color:#ff6b35;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#fee72;stop-opacity:0.5" />
+    </radialGradient>
+    
+    <!-- Magic glow -->
+    <radialGradient id="magicGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#fee72;stop-opacity:0.8" />
+      <stop offset="70%" style="stop-color:#bd1d21;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#bd1d21;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Wizard robe gradient -->
+    <linearGradient id="robeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2c1810;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3d2817;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4a2c1a;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Dragon scale gradient -->
+    <linearGradient id="dragonScale" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b0000;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#bd1d21;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#dc2626;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Magic sparkle filter -->
+    <filter id="sparkle">
+      <feGaussianBlur stdDeviation="1" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Glow filter -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Sky background -->
+  <rect width="600" height="300" fill="url(#skyGradient)"/>
+  
+  <!-- Distant mountains -->
+  <polygon points="0,200 100,120 200,140 300,100 400,130 500,110 600,150 600,300 0,300" 
+           fill="#1a1a1a" opacity="0.7"/>
+  
+  <!-- Stars in sky -->
+  <g fill="#fee72" opacity="0.8">
+    <circle cx="80" cy="40" r="1"/>
+    <circle cx="150" cy="25" r="0.8"/>
+    <circle cx="220" cy="35" r="1.2"/>
+    <circle cx="300" cy="20" r="0.9"/>
+    <circle cx="380" cy="30" r="1.1"/>
+    <circle cx="450" cy="25" r="0.7"/>
+    <circle cx="520" cy="40" r="1"/>
+    <circle cx="580" cy="30" r="0.8"/>
+  </g>
+  
+  <!-- Dragon (left side) -->
+  <g transform="translate(50, 80)">
+    <!-- Dragon body -->
+    <ellipse cx="0" cy="20" rx="25" ry="15" fill="url(#dragonScale)" opacity="0.9"/>
+    <ellipse cx="15" cy="15" rx="20" ry="12" fill="url(#dragonScale)" opacity="0.8"/>
+    
+    <!-- Dragon head -->
+    <ellipse cx="35" cy="10" rx="18" ry="12" fill="url(#dragonScale)"/>
+    <circle cx="45" cy="8" r="3" fill="#fee72"/> <!-- Eye -->
+    
+    <!-- Dragon wings -->
+    <path d="M 10 5 Q 0 -10 -10 0 Q 0 10 10 5" fill="#8b0000" opacity="0.8"/>
+    <path d="M 20 5 Q 30 -10 40 0 Q 30 10 20 5" fill="#8b0000" opacity="0.8"/>
+    
+    <!-- Dragon tail -->
+    <path d="M -20 20 Q -35 30 -30 45 Q -25 40 -20 20" fill="url(#dragonScale)"/>
+    
+    <!-- Dragon fire breath -->
+    <ellipse cx="55" cy="12" rx="15" ry="8" fill="url(#fireGradient)" opacity="0.8"/>
+    <ellipse cx="70" cy="12" rx="12" ry="6" fill="url(#fireGradient)" opacity="0.6"/>
+    <ellipse cx="82" cy="12" rx="8" ry="4" fill="url(#fireGradient)" opacity="0.4"/>
+  </g>
+  
+  <!-- Wizard (center) -->
+  <g transform="translate(250, 120)">
+    <!-- Wizard body -->
+    <ellipse cx="0" cy="25" rx="12" ry="20" fill="url(#robeGradient)"/>
+    
+    <!-- Wizard head -->
+    <circle cx="0" cy="0" r="8" fill="#f4c2a1"/>
+    
+    <!-- Wizard hat -->
+    <path d="M -8 -5 Q 0 -15 8 -5 L 6 -8 Q 0 -18 -6 -8 Z" fill="#2c1810"/>
+    <ellipse cx="0" cy="-12" rx="6" ry="3" fill="#bd1d21"/>
+    
+    <!-- Wizard beard -->
+    <path d="M -3 5 Q 0 12 3 5" fill="#d4af37" stroke="#d4af37" stroke-width="1"/>
+    
+    <!-- Wizard staff -->
+    <line x1="15" y1="5" x2="25" y2="-5" stroke="#8b4513" stroke-width="3"/>
+    <circle cx="25" cy="-5" r="3" fill="url(#magicGlow)" filter="url(#glow)"/>
+    
+    <!-- Magic aura around wizard -->
+    <circle cx="0" cy="0" r="25" fill="none" stroke="url(#magicGlow)" stroke-width="2" opacity="0.6" filter="url(#glow)"/>
+  </g>
+  
+  <!-- Second Dragon (right side) -->
+  <g transform="translate(450, 90)">
+    <!-- Dragon body -->
+    <ellipse cx="0" cy="20" rx="30" ry="18" fill="url(#dragonScale)" opacity="0.9"/>
+    <ellipse cx="20" cy="15" rx="25" ry="15" fill="url(#dragonScale)" opacity="0.8"/>
+    
+    <!-- Dragon head -->
+    <ellipse cx="40" cy="8" rx="20" ry="15" fill="url(#dragonScale)"/>
+    <circle cx="50" cy="5" r="4" fill="#fee72"/> <!-- Eye -->
+    
+    <!-- Dragon wings -->
+    <path d="M 15 0 Q 5 -15 -5 -5 Q 5 5 15 0" fill="#8b0000" opacity="0.8"/>
+    <path d="M 25 0 Q 35 -15 45 -5 Q 35 5 25 0" fill="#8b0000" opacity="0.8"/>
+    
+    <!-- Dragon tail -->
+    <path d="M -25 20 Q -40 30 -35 50 Q -30 45 -25 20" fill="url(#dragonScale)"/>
+    
+    <!-- Dragon fire breath -->
+    <ellipse cx="65" cy="10" rx="18" ry="10" fill="url(#fireGradient)" opacity="0.8"/>
+    <ellipse cx="80" cy="10" rx="15" ry="8" fill="url(#fireGradient)" opacity="0.6"/>
+    <ellipse cx="92" cy="10" rx="10" ry="5" fill="url(#fireGradient)" opacity="0.4"/>
+  </g>
+  
+  <!-- Magic spells and sparkles -->
+  <g fill="#fee72" opacity="0.9" filter="url(#sparkle)">
+    <!-- Sparkles around wizard -->
+    <circle cx="200" cy="100" r="1.5"/>
+    <circle cx="220" cy="80" r="1"/>
+    <circle cx="180" cy="90" r="1.2"/>
+    <circle cx="210" cy="110" r="0.8"/>
+    <circle cx="190" cy="70" r="1.1"/>
+    
+    <!-- Sparkles around dragons -->
+    <circle cx="100" cy="60" r="1"/>
+    <circle cx="120" cy="70" r="1.3"/>
+    <circle cx="80" cy="80" r="0.9"/>
+    <circle cx="500" cy="50" r="1.2"/>
+    <circle cx="480" cy="70" r="1"/>
+    <circle cx="520" cy="80" r="1.1"/>
+  </g>
+  
+  <!-- Magic energy streams -->
+  <g stroke="#bd1d21" stroke-width="1" opacity="0.6" fill="none">
+    <path d="M 200 100 Q 150 80 100 70"/>
+    <path d="M 200 100 Q 250 80 300 70"/>
+    <path d="M 200 100 Q 180 60 160 40"/>
+    <path d="M 200 100 Q 220 60 240 40"/>
+  </g>
+  
+  <!-- Ground/landscape -->
+  <rect x="0" y="250" width="600" height="50" fill="#2d1810" opacity="0.8"/>
+  
+  <!-- Magical portal in background -->
+  <circle cx="300" cy="200" r="40" fill="none" stroke="url(#magicGlow)" stroke-width="3" opacity="0.6"/>
+  <circle cx="300" cy="200" r="25" fill="url(#magicGlow)" opacity="0.3"/>
+</svg>

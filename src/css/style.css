@@ -1,0 +1,491 @@
+/* Custom styles to complement Lipson */
+
+/* Import Lipson */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Base styles */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  color: #333; /* Dark text for light theme */
+  background-color: #ffffff; /* Light background */
+  background-image: 
+    radial-gradient(circle at 20% 80%, rgba(37, 99, 235, 0.05) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(16, 185, 129, 0.03) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(37, 99, 235, 0.02) 0%, transparent 50%);
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  box-shadow: 0 4px 8px rgba(37, 99, 235, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nav-brand a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff; /* White text for contrast on blue header */
+  text-decoration: none;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  color: #ffffff; /* White text for contrast on blue header */
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+.nav-link:hover {
+  color: #f3f4f6; /* Light gray for hover */
+  background-color: rgba(255, 255, 255, 0.1);
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+/* Main content */
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 4rem 0;
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 50%, #1e40af 100%);
+  color: #ffffff; /* White text for contrast on blue background */
+  border-radius: 12px;
+  margin-bottom: 3rem;
+  border: 2px solid #e5e7eb; /* Light border */
+  box-shadow: 0 8px 32px rgba(37, 99, 235, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 70% 80%, rgba(16, 185, 129, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  position: relative;
+  z-index: 1;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  opacity: 0.95;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+  position: relative;
+  z-index: 1;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+  border: 2px solid #e5e7eb;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: #ffffff; /* White text for contrast on blue background */
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+  color: #ffffff; /* White text maintained */
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(37, 99, 235, 0.4);
+  border-color: #2563eb;
+}
+
+/* Featured posts */
+.featured-posts {
+  margin-top: 3rem;
+}
+
+.featured-posts h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #1f2937; /* Dark gray for light theme */
+  text-shadow: none;
+}
+
+.post-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.post-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 1px solid #e5e7eb; /* Light border */
+}
+
+.post-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  border-color: #2563eb;
+}
+
+.post-card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.post-card-content {
+  padding: 1.5rem;
+}
+
+.post-card-content h3 {
+  margin-bottom: 0.5rem;
+}
+
+.post-card-content h3 a {
+  color: #1f2937; /* Dark gray for light theme */
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-shadow: none;
+}
+
+.post-card-content h3 a:hover {
+  color: #2563eb; /* Blue for hover */
+  text-shadow: none;
+}
+
+.post-card-date {
+  color: #6b7280; /* Gray for light theme */
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  opacity: 0.9;
+}
+
+.post-card-excerpt {
+  color: #374151; /* Dark gray for light theme */
+  line-height: 1.5;
+  opacity: 0.95;
+}
+
+/* Blog listing */
+.posts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.post-summary {
+  display: flex;
+  gap: 1.5rem;
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s;
+  border: 1px solid #e5e7eb; /* Light border */
+}
+
+.post-summary:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-color: #2563eb;
+}
+
+.post-summary-image {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.post-summary-content {
+  flex: 1;
+}
+
+.post-summary-content h2 {
+  margin-bottom: 0.5rem;
+}
+
+.post-summary-content h2 a {
+  color: #1f2937; /* Dark gray for light theme */
+  text-decoration: none;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-shadow: none;
+}
+
+.post-summary-content h2 a:hover {
+  color: #2563eb; /* Blue for hover */
+  text-shadow: none;
+}
+
+.post-meta {
+  color: #6b7280; /* Gray for light theme */
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+  opacity: 0.9;
+}
+
+.post-excerpt {
+  color: #374151; /* Dark gray for light theme */
+  line-height: 1.5;
+  opacity: 0.95;
+}
+
+/* Individual post */
+.post {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb; /* Light border */
+}
+
+.post-header {
+  margin-bottom: 2rem;
+}
+
+.post-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.post-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1f2937; /* Dark gray for light theme */
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  text-shadow: none;
+}
+
+.post-meta {
+  display: flex;
+  gap: 1rem;
+  color: #6b7280; /* Gray for light theme */
+  font-size: 0.875rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.post-content {
+  line-height: 1.7;
+  color: #374151; /* Dark gray for light theme */
+}
+
+.post-content h1,
+.post-content h2,
+.post-content h3,
+.post-content h4,
+.post-content h5,
+.post-content h6 {
+  color: #1f2937; /* Dark gray for light theme */
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  text-shadow: none;
+}
+
+.post-content h1 { font-size: 2rem; }
+.post-content h2 { font-size: 1.75rem; }
+.post-content h3 { font-size: 1.5rem; }
+
+.post-content p {
+  margin-bottom: 1.5rem;
+}
+
+.post-content code {
+  background: #f3f4f6;
+  color: #1f2937; /* Dark gray for light theme */
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-family: 'Monaco', 'Menlo', monospace;
+  font-size: 0.875rem;
+  border: 1px solid #e5e7eb; /* Light border */
+}
+
+.post-content pre {
+  background: #f9fafb;
+  color: #1f2937; /* Dark gray for light theme */
+  padding: 1.5rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border: 1px solid #e5e7eb; /* Light border */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.post-content pre code {
+  background: none;
+  padding: 0;
+  color: inherit;
+}
+
+.post-content blockquote {
+  border-left: 4px solid #2563eb; /* Blue border for light theme */
+  padding-left: 1.5rem;
+  margin: 1.5rem 0;
+  color: #374151; /* Dark gray for light theme */
+  font-style: italic;
+  background: rgba(37, 99, 235, 0.05);
+  padding: 1rem 1.5rem;
+  border-radius: 0 8px 8px 0;
+}
+
+.post-content ul,
+.post-content ol {
+  margin: 1.5rem 0;
+  padding-left: 2rem;
+}
+
+.post-content li {
+  margin-bottom: 0.5rem;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 2rem;
+  color: #6b7280; /* Gray for light theme */
+  border-top: 2px solid #e5e7eb; /* Light border */
+  margin-top: 4rem;
+  background: #f9fafb;
+  box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  .nav-links {
+    gap: 1rem;
+  }
+  
+  .main {
+    padding: 1rem;
+  }
+  
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+  .post-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .post-summary {
+    flex-direction: column;
+  }
+  
+  .post-summary-image {
+    width: 100%;
+    height: 200px;
+  }
+  
+  .post {
+    padding: 1rem;
+  }
+  
+  .post-title {
+    font-size: 2rem;
+  }
+}
+
+/* Additional light theme enhancements */
+a {
+  color: #2563eb; /* Blue for light theme */
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #1d4ed8; /* Darker blue for hover */
+}
+
+/* Scrollbar styling for light theme */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+}
+
+/* Selection styling */
+::selection {
+  background: #2563eb;
+  color: #ffffff; /* White for contrast on blue background */
+}
+
+::-moz-selection {
+  background: #2563eb;
+  color: #ffffff; /* White for contrast on blue background */
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Started with Eleventy | Realm of Digital Sorcery</title>
+    
+    <link rel="stylesheet" href="/css/lipson.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <a href="/" class="nav-link">Realm of Digital Sorcery</a>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Portal</a>
+                <a href="/posts/" class="nav-link">Chronicles</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        
+<article class="post">
+    <header class="post-header">
+        
+        <img src="/images/eleventy-logo.jpg" alt="Getting Started with Eleventy" class="post-image">
+        
+        <h1 class="post-title">Getting Started with Eleventy</h1>
+        <div class="post-meta">
+            <time class="post-date" datetime="January 14, 2024">January 14, 2024</time>
+            
+            <span class="post-author">by John Doe</span>
+            
+        </div>
+    </header>
+    
+    <div class="post-content">
+        <h1>Getting Started with Eleventy</h1>
+<p>Eleventy is a simpler static site generator that transforms templates into HTML. It's written in JavaScript and supports multiple template languages.</p>
+<h2>Why Choose Eleventy?</h2>
+<ul>
+<li><strong>Zero-config by default</strong> - Works out of the box</li>
+<li><strong>Template flexibility</strong> - Use any template language you prefer</li>
+<li><strong>Fast builds</strong> - Optimized for performance</li>
+<li><strong>Great documentation</strong> - Easy to learn and use</li>
+</ul>
+<h2>Installation</h2>
+<p>Getting started with Eleventy is straightforward:</p>
+<pre><code class="language-bash">npm install @11ty/eleventy
+</code></pre>
+<h2>Basic Configuration</h2>
+<p>Create an <code>.eleventy.js</code> file in your project root:</p>
+<pre><code class="language-javascript">module.exports = function(eleventyConfig) {
+  return {
+    dir: {
+      input: &quot;src&quot;,
+      output: &quot;_site&quot;
+    }
+  };
+};
+</code></pre>
+<h2>Your First Template</h2>
+<p>Create a simple HTML file in your <code>src</code> directory:</p>
+<pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My Eleventy Site&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello, Eleventy!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+<h2>Building Your Site</h2>
+<p>Run the build command:</p>
+<pre><code class="language-bash">npx eleventy
+</code></pre>
+<p>This will generate your static site in the <code>_site</code> directory.</p>
+<h2>Conclusion</h2>
+<p>Eleventy is a powerful and flexible static site generator that's perfect for blogs, documentation sites, and other static content. Its simplicity and performance make it an excellent choice for modern web development.</p>
+<p>Start building with Eleventy today and experience the joy of static site generation!</p>
+
+    </div>
+</article>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Realm of Digital Sorcery. Woven with Eleventy and Lipson magic.</p>
+    </footer>
+</body>
+</html>

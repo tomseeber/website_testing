@@ -1,0 +1,33 @@
+---
+layout: base.njk
+title: Home
+metaDescription: "Welcome to the mystical realm of digital sorcery. Explore ancient arts of webcraft, enchanted styling, and digital storytelling in this magical blog."
+---
+
+<!-- Full-width fantasy header -->
+<div class="fantasy-header">
+    <img src="/images/fantasy-header.svg" alt="Fantasy Header with Wizards and Dragons" class="header-image">
+    <div class="header-overlay">
+        <h1>Welcome to the Realm of Digital Sorcery</h1>
+        <p>A collection of mystical knowledge, ancient arts, and digital chronicles.</p>
+        <a href="/posts/" class="btn btn-primary">Explore the Chronicles</a>
+    </div>
+</div>
+
+<section class="featured-posts">
+    <h2>Latest Chronicles</h2>
+    <div class="post-grid">
+        {% for post in collections.posts | head(3) %}
+        <article class="post-card">
+            {% if post.data.titleImage %}
+            <img src="{{ post.data.titleImage }}" alt="{{ post.data.title }}" class="post-card-image">
+            {% endif %}
+            <div class="post-card-content">
+                <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+                <p class="post-card-date">{{ post.data.date | date }}</p>
+                <p class="post-card-excerpt">{{ post.data.excerpt or post.templateContent | truncate(150) }}</p>
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+</section>

@@ -1,0 +1,22 @@
+---
+layout: base.njk
+---
+
+<article class="post">
+    <header class="post-header">
+        {% if titleImage %}
+        <img src="{{ titleImage }}" alt="{{ title }}" class="post-image">
+        {% endif %}
+        <h1 class="post-title">{{ title }}</h1>
+        <div class="post-meta">
+            <time class="post-date" datetime="{{ date | date('YYYY-MM-DD') }}">{{ date | date }}</time>
+            {% if author %}
+            <span class="post-author">by {{ author }}</span>
+            {% endif %}
+        </div>
+    </header>
+    
+    <div class="post-content">
+        {{ content | safe }}
+    </div>
+</article>

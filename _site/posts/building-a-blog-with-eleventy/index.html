@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Chronicles of Digital Storytelling: Building a Blog with Eleventy | Realm of Digital Sorcery</title>
+    
+    <meta name="description" content="Master the ancient art of digital storytelling with Eleventy. Learn to create mystical blogs that captivate readers and weave powerful narratives in the digital realm.">
+    
+    <link rel="stylesheet" href="/css/lipson.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <a href="/" class="nav-link">Realm of Digital Sorcery</a>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Portal</a>
+                <a href="/posts/" class="nav-link">Chronicles</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        
+<article class="post">
+    <header class="post-header">
+        
+        <img src="/images/ancient-scroll.svg" alt="The Chronicles of Digital Storytelling: Building a Blog with Eleventy" class="post-image">
+        
+        <h1 class="post-title">The Chronicles of Digital Storytelling: Building a Blog with Eleventy</h1>
+        <div class="post-meta">
+            <time class="post-date" datetime="January 24, 2024">January 24, 2024</time>
+            
+            <span class="post-author">by Sage the Storyteller</span>
+            
+        </div>
+    </header>
+    
+    <div class="post-content">
+        <h1>The Chronicles of Digital Storytelling: Building a Blog with Eleventy</h1>
+<p>Creating a mystical blog with Eleventy is a deeply rewarding experience that combines the ancient power of static site generation with the flexibility of modern digital sorcery. This sacred art allows you to weave compelling narratives in the digital realm.</p>
+<h2>Why Choose Eleventy for Digital Storytelling?</h2>
+<p>Eleventy is perfect for mystical blogs because it:</p>
+<ul>
+<li><strong>Handles content naturally</strong> - Markdown support flows like ancient scrolls</li>
+<li><strong>Generates fast sites</strong> - No database or server required, just pure magic</li>
+<li><strong>Scales easily</strong> - From personal chronicles to vast digital libraries</li>
+<li><strong>SEO friendly</strong> - Clean, semantic HTML that search engines understand</li>
+</ul>
+<h2>The Sacred Structure</h2>
+<p>A typical Eleventy blog follows this mystical architecture:</p>
+<pre><code>src/
+├── _includes/          # Sacred templates
+│   ├── base.njk       # The foundation template
+│   └── post.njk       # The story template
+├── posts/             # Your chronicles
+│   ├── story-1.md
+│   └── story-2.md
+├── index.njk          # The main portal
+└── posts.njk          # The chronicle index
+</code></pre>
+<h2>Setting Up the Sacred Collections</h2>
+<p>Collections are the heart of an Eleventy blog, like the central library of a mystical academy. Configure them in your <code>.eleventy.js</code>:</p>
+<pre><code class="language-javascript">eleventyConfig.addCollection(&quot;posts&quot;, function(collectionApi) {
+  return collectionApi.getFilteredByGlob(&quot;src/posts/*.md&quot;)
+    .sort(function(a, b) {
+      return b.date - a.date;
+    });
+});
+</code></pre>
+<h2>Creating Your Digital Chronicles</h2>
+<p>Each blog post is a markdown file with sacred front matter:</p>
+<pre><code class="language-markdown">---
+layout: post.njk
+title: &quot;My Digital Chronicle&quot;
+date: 2024-01-15
+author: &quot;Your Mystical Name&quot;
+excerpt: &quot;A brief description of your tale&quot;
+---
+
+# Your Digital Chronicle
+
+Weave your story here in markdown...
+</code></pre>
+<h2>The Art of Template Development</h2>
+<p>Create sacred templates for your blog:</p>
+<h3>The Foundation Template</h3>
+<pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;The Chronicles of Digital Storytelling: Building a Blog with Eleventy&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+<h3>The Story Template</h3>
+<pre><code class="language-html">---
+layout: base.njk
+---
+
+&lt;article&gt;
+    &lt;h1&gt;The Chronicles of Digital Storytelling: Building a Blog with Eleventy&lt;/h1&gt;
+    &lt;time&gt;January 24, 2024&lt;/time&gt;
+    
+&lt;/article&gt;
+</code></pre>
+<h2>Adding Mystical Features</h2>
+<h3>The Art of Pagination</h3>
+<pre><code class="language-javascript">eleventyConfig.addCollection(&quot;posts&quot;, function(collectionApi) {
+  return collectionApi.getFilteredByGlob(&quot;src/posts/*.md&quot;)
+    .sort(function(a, b) {
+      return b.date - a.date;
+    });
+});
+</code></pre>
+<h3>Tags and Categories</h3>
+<p>Add mystical tags to your front matter and create tag pages:</p>
+<pre><code class="language-markdown">---
+tags: [&quot;javascript&quot;, &quot;tutorial&quot;]
+---
+</code></pre>
+<h3>The RSS Feed of Knowledge</h3>
+<p>Generate an RSS feed for your blog using Eleventy's built-in capabilities.</p>
+<h2>The Great Deployment</h2>
+<p>Deploy your Eleventy blog to these sacred realms:</p>
+<ul>
+<li><strong>Netlify</strong> - Drag and drop deployment like a magical portal</li>
+<li><strong>Vercel</strong> - Git-based deployment through the ethereal network</li>
+<li><strong>GitHub Pages</strong> - Free hosting for public repositories</li>
+<li><strong>Any static hosting</strong> - Since it's just HTML/CSS/JS, pure and simple</li>
+</ul>
+<h2>The Sacred Performance Arts</h2>
+<ol>
+<li><strong>Optimize your images</strong> - Use modern formats like WebP for faster loading</li>
+<li><strong>Minify your assets</strong> - Reduce file sizes for swifter access</li>
+<li><strong>Use a CDN</strong> - Serve assets globally through the ethereal network</li>
+<li><strong>Enable compression</strong> - Gzip/Brotli compression for maximum efficiency</li>
+</ol>
+<h2>The Path of Mastery</h2>
+<p>Eleventy makes building a blog straightforward and enjoyable. Its flexibility allows you to create exactly the blog you envision, while its performance ensures your readers have a truly magical experience.</p>
+<p>Begin your Eleventy blog journey today and join the community of digital sorcerers who've discovered the true joy of static site generation!</p>
+
+    </div>
+</article>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Realm of Digital Sorcery. Woven with Eleventy and Lipson magic.</p>
+    </footer>
+</body>
+</html>
